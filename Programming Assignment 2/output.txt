@@ -1,0 +1,22 @@
+Parameters -- Mode: 4  Learning Rate: 0.10  Number of Epochs : 2  Batch Size: 10Torch device selected: cuda
+------ EPOCH: 1/2 ------
+Train set: Average loss: 0.1430, Accuracy: 57409/60000 (96%)
+Test set: Average loss: 0.0457, Accuracy: 9862/10000 (99%)
+------ EPOCH: 2/2 ------
+Train set: Average loss: 0.0583, Accuracy: 59029/60000 (98%)
+Test set: Average loss: 0.1372, Accuracy: 9551/10000 (96%)
+------ Final Result ------
+Accuracy is 98.62%
+Training and Evaluation Finished.
+
+Parameters -- Mode: 2  Learning Rate: 0.03  Number of Epochs : 2  Batch Size: 10Torch device selected: cuda
+------ EPOCH: 1/2 ------
+Train set: Average loss: 1.3546, Accuracy: 31914/60000 (53%)
+Test set: Average loss: 0.3052, Accuracy: 9134/10000 (91%)
+------ EPOCH: 2/2 ------
+Train set: Average loss: 0.2180, Accuracy: 56173/60000 (94%)
+Test set: Average loss: 0.1455, Accuracy: 9560/10000 (96%)
+------ Final Result ------
+Accuracy is 95.60%
+Training and Evaluation Finished.
+
